@@ -1,3 +1,9 @@
+## 2026-12-06 — Professional profile
+
+- Present creator management and Discord administration/moderation alongside software development in the hero, profile, timeline, capabilities and contact copy.
+- Include creator names supplied by Pablo in the biography; distinguish management from project-specific development roles.
+- Align page metadata and structured data, and add profile regression coverage.
+
 ## 2026-10-04 — Project accuracy, visible evidence and contact cleanup
 
 - Correct KiCord to a closed-source Discord client, the portfolio to this HTML/CSS/JS website, and KernelOS to a custom Windows ISO with a support/community contribution.

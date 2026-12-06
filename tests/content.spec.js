@@ -126,3 +126,19 @@ test('laboratory public repository is linked from its canonical case and modal',
   await expect(page.locator('main').locator(repo)).toBeVisible();
   await expect(page.locator('main')).toContainText('TypeScript');
 });
+
+
+test('professional profile presents creator management and Discord administration consistently', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.hero-sub')).toContainText('manager de creadores');
+  for (const creator of ['Robleis', 'ThiagoIUTU', 'Nate Gentile', 'Edgar Pons']) {
+    await expect(page.locator('#about .about-body').filter({ hasText: 'manager de creadores' })).toContainText(creator);
+  }
+  await expect(page.locator('#timeline')).toContainText('Creator Manager');
+  await expect(page.locator('#timeline')).toContainText('Administración y moderación de comunidades');
+  await expect(page.locator('#skills .cap-card').last()).toContainText('Management de creadores');
+  await expect(page).toHaveTitle(/Creator Manager/);
+  const profile = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
+  expect(profile.jobTitle).toContain('Creator Manager');
+  expect(profile.jobTitle).toContain('Community Manager');
+});
