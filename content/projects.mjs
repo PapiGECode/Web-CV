@@ -68,7 +68,7 @@ export const projects = [
     summary: 'Un proyecto web dedicado al universo de Robleis.',
     role: 'Desarrollo del proyecto web',
     overview: 'Proyecto de desarrollo web centrado en Robleis. Forma parte de mi trabajo con experiencias digitales dedicadas a creadores y artistas.',
-    approach: 'Trabajo en el proyecto web y su presentación digital. Esta ficha no implica una vinculación oficial con el artista.',
+    approach: 'Esta ficha describe el desarrollo del proyecto web y su presentación digital, por separado de mi labor de management.',
     tags: ['Web', 'Música', 'Identidad'], links: [], next: 'thiago-community',
     details: [{ title: 'Enfoque', text: 'Una experiencia web que toma a Robleis como tema central, no una plantilla de portfolio personal.' }],
   },
